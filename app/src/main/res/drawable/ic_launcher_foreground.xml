@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Document / notepad square outline (white stroke, no fill) -->
+    <path
+        android:strokeWidth="6.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:pathData="M28,18 L80,18 Q90,18 90,28 L90,80 Q90,90 80,90 L28,90 Q18,90 18,80 L18,28 Q18,18 28,18 Z" />
+
+    <!-- Pen body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,41 L62,35 L39,59 L44,64 Z" />
+
+    <!-- Pen eraser cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,31 L72,36 L68,41 L62,35 Z" />
+
+    <!-- Pen nib tip -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,59 L44,64 L36,67 Z" />
+
+</vector>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "411079346100",
+    "project_id": "noteme-d934e",
+    "storage_bucket": "noteme-d934e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411079346100:android:002d19d94d0a9276c994e1",
+        "android_client_info": {
+          "package_name": "com.azyzyy.noteme"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "411079346100-v1mvmofc1v67dt352a2hmhjs1ig2fnol.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.azyzyy.noteme",
+            "certificate_hash": "8215aa3ce49397e0cc731e376ea932bf21dea780"
+          }
+        },
+        {
+          "client_id": "411079346100-cpektm1v3dcm5hfl9eip3ppevd4a9kjb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg6OVQ78N5ileu84v0GxqDIzaEbsyKtE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "411079346100-cpektm1v3dcm5hfl9eip3ppevd4a9kjb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
